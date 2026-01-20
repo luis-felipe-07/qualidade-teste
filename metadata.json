@@ -1,0 +1,7 @@
+{
+  "name": "PlywoodQC Pro",
+  "description": "Aplicativo especializado para controle de qualidade na indústria de compensados, com foco em registros de inspeção e estatísticas de produção.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
